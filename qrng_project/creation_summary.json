@@ -1,0 +1,36 @@
+{
+  "project_dir": "/mnt/data/qrng_project",
+  "created_files": [
+    "README.md",
+    "requirements.txt",
+    "main.py",
+    "demo_output.json",
+    "LICENSE",
+    ".gitignore"
+  ],
+  "demo_output": {
+    "bits": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "format": "bin",
+    "value": "0110101101011000",
+    "backend": "numpy_fallback",
+    "n_bits": 16
+  },
+  "run_message": "Saved output to /mnt/data/qrng_project/demo_output.json"
+}
